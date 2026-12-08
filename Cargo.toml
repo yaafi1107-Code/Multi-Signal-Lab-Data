@@ -1,0 +1,8 @@
+[package]
+name = "enose_signal_lab"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+eframe = "0.31"
+egui_plot = "0.32"
+serde_json = "1"
